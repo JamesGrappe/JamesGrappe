@@ -23,7 +23,7 @@
       <p>I'm looking for internships and research in aerospace, fluids, structures, and simulation software. Reach me at <a href="mailto:jgextramail123@gmail.com">jgextramail123@gmail.com</a> or see my <a href="https://jamesgrappe.me/resume.pdf">resume</a>.</p>
       <br>
     </td>
-    <td width="36%" align="center"><img src="assets/hull.svg" width="230" alt=""></td>
+    <td width="36%" align="center"><img src="assets/airfoil.svg" width="280" alt="Streamlines around a Joukowski airfoil"></td>
   </tr>
 </table>
 
@@ -51,5 +51,17 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SolidWorks-000000?style=for-the-badge&logo=dassaultsystemes&logoColor=white" alt="SolidWorks">
+  <img src="https://img.shields.io/badge/Onshape-000000?style=for-the-badge" alt="Onshape">
+  <img src="https://img.shields.io/badge/Ansys_Fluent-000000?style=for-the-badge&logo=ansys&logoColor=white" alt="Ansys Fluent">
+  <img src="https://img.shields.io/badge/OpenFOAM-000000?style=for-the-badge" alt="OpenFOAM">
+  <img src="https://img.shields.io/badge/MATLAB-000000?style=for-the-badge" alt="MATLAB">
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/WebAssembly-000000?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly">
+  <img src="https://img.shields.io/badge/LaTeX-000000?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX">
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="">
